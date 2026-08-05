@@ -1,0 +1,28 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.topSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.middleSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.bottomSection {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .topSection,
+  .middleSection {
+    grid-template-columns: 1fr;
+  }
+}
